@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Hamburgueria</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+<header>
+    <a href="#" class="logo">🍔 Burger</a>
+
+    <!-- Botão hamburger para celular -->
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav>
+        <div class="nav-links">
+            <a href="#home">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#porcoes">Porções</a>
+            <a href="#pizza">Pizza</a>
+            <a href="#refri">Refrigerante</a>
+            <a href="#contato">Contato</a>
+        </div>
+        <div class="nav-btn">
+            <a href="#cardapio" class="btn">Peça Agora</a>
+        </div>
+    </nav>
+</header>
+
+    
+    <!-- HERO -->
+    <section id="home" class="hero-wrapper">
+        <article class="hero">
+            <div>
+                <h1>O Melhor Hambúrguer da Cidade</h1>
+                <p>Ingredientes frescos e entrega rápida.</p>
+                <a href="https://wa.me/5511999999999" class="btn btn-outline">📲 WhatsApp</a>
+
+                <ul class="hero-stats">
+                    <li><strong>+500</strong> Clientes felizes</li>
+                    <li><strong>4.9</strong> Avaliação ⭐</li>
+                    <li><strong>40min</strong> ou dinheiro de volta</li>
+                </ul>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Hambúrguer">
+        </article>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio" class="cardapio">
+        <h2>Nosso Cardápio</h2>
+        <ul class="menu-grid">
+            <li>
+                <img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?q=80&w=387&auto=format&fit=crop" alt="Hambúrguer Clássico">
+                <h3>Hambúrguer Clássico</h3>
+                <p>Pão de hambúrguer, hambúrguer de carne bovina grelhado, queijo, alface, tomate, cebola</p>
+                <strong>R$ 25,00</strong>
+                <button class="btn" onclick="addToCart('Hambúrguer Clássico', 25.00)">Adicionar</button>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGFtYnVyZ3VlcnxlbnwwfHwwfHx8MA%3D%3D" alt="Burger Bacon">
+                <h3>Burger Bacon</h3>
+                <p>Pão de hambúrguer, hambúrguer de carne bovina grelhado, queijo, bacon crocante, alface, tomate, cebola</p>
+                <strong>R$ 34,90</strong>
+                <button class="btn" onclick="addToCart('Burger Bacon', 34.90)">Adicionar</button>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1596956470007-2bf6095e7e16?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGhhbWJ1cmd1ZXJ8ZW58MHx8MHx8fDA%3D" alt="Burger Duplo">
+                <h3>Burger Duplo</h3>
+                <p>Pão de hambúrguer, dois hambúrgueres de carne bovina grelhados, queijo, alface, tomate, cebola</p>
+                <strong>R$ 42,90</strong>
+                <button class="btn" onclick="addToCart('Burger Duplo', 42.90)">Adicionar</button>
+            </li>
+
+            <li>
+                <img src="https://images.unsplash.com/photo-1713330801172-03f8d1c0dde7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGhhbWJ1cmd1ZXJ8ZW58MHx8MHx8fDA%3D" alt="Burger Veggie">
+                <h3>Burger Veggie</h3>
+                <p>Pão de hambúrguer, hambúrguer vegetal (feijão, grão-de-bico ou soja), queijo, alface, tomate, cebola</p>
+                <strong>R$ 30,90</strong>
+                <button class="btn" onclick="addToCart('Burger Veggie', 30.90)">Adicionar</button>
+            </li>
+
+            <li>
+                <img src="https://media.istockphoto.com/id/2194895855/pt/foto/delicious-gourmet-double-handmade-burger-with-double-cheddar-special-white-sauce-crispy-bacon.jpg?s=612x612&w=0&k=20&c=c0HfLht07Zlwht1EjnBSO6L7a1jdtZdeO89fs-CVekI=" alt="Duplo de Carne">
+                <h3>Duplo de Carne</h3>
+                <p>Pão de hambúrguer, dois hambúrgueres de carne bovina grelhados, queijo, bacon opcional, alface, tomate, cebola</p>
+                <strong>R$ 35,90</strong>
+                <button class="btn" onclick="addToCart('Duplo de Carne', 35.90)">Adicionar</button>
+            </li>
+
+            <li>
+                <img src="https://media.istockphoto.com/id/1465243813/pt/foto/anchovy-and-cheese-pizza.jpg?s=612x612&w=0&k=20&c=DlXRK6ocx8uTTkas1BAqOqS3mqSZFVEUAlOC3hCPorA=" alt="Mega Hambúrguer (Triplo)">
+                <h3>Mega Hambúrguer (Triplo)</h3>
+                <p>Pão de hambúrguer, três hambúrgueres de carne bovina grelhados, queijo, bacon, alface, tomate, cebola</p>
+                <strong>R$ 40,00</strong>
+                <button class="btn" onclick="addToCart('Mega Hambúrguer (Triplo)', 40.00)">Adicionar</button>
+            </li>
+        </ul>
+    </section>
+
+     <section id="porcoes" class="porcoes">
+        <h2>Porções</h2>
+        <ul class="menu-grid">
+            <li>
+                <img src="https://media.istockphoto.com/id/1222278749/pt/foto/portion-of-french-fries-served-as-an-aperitif.webp?a=1&b=1&s=612x612&w=0&k=20&c=GWvQP3CNydA2wo8l38t3_cJisx2HK2pJfYtic_umcgs=" alt="Batata Frita Tradicional">
+                <h3>Batata Frita Tradicional</h3>
+                <p>batatas fritas crocantes, sal a gosto</p>
+                <strong>R$ 15,00</strong>
+                <button class="btn" onclick="addToCart('Batata Frita Tradicional', 15.00)">Adicionar</button>
+            </li>
+             <li>
+                <img src="https://media.istockphoto.com/id/1513782255/pt/foto/crispy-bacon-cheddar-fries.webp?a=1&b=1&s=612x612&w=0&k=20&c=HY5JoU8lGsklmL6PgmeGGz4lMP3VPzWH9LXnRfQrNbc=" alt="Batata Frita com Cheddar e Bacon">
+                <h3>Batata Frita com Cheddar e Bacon</h3>
+                <p>batatas fritas crocantes, molho cheddar, bacon crocante, sal a gosto.</p>
+                <strong>R$ 28,90</strong>
+                <button class="btn" onclick="addToCart('Batata Frita com Cheddar e Bacon', 28.90)">Adicionar</button>
+            </li>
+             <li>
+                <img src="https://media.istockphoto.com/id/1313732602/pt/foto/fried-chicken-nuggets-with-ketchp-and-rose-sauce.webp?a=1&b=1&s=612x612&w=0&k=20&c=pt2ZZr-B_58spEC6dNn3_HTsodoxNAirQwW_HoA-NwU=" alt="Nuggets de Frango">
+                <h3>Nuggets de Frango</h3>
+                <p>pedaços de frango empanados e fritos, servidos com molho.</p>
+                <strong>R$ 20,00</strong>
+                <button class="btn" onclick="addToCart('Nuggets de Frango', 20.00)">Adicionar</button>
+            </li>
+             <li>
+                <img src="https://media.istockphoto.com/id/986883236/pt/foto/slices-of-nduja-salami.webp?a=1&b=1&s=612x612&w=0&k=20&c=GslaGIiqAfDi7q-6AWcpElnEsn7wScVCFyX45M2xpi8=" alt="Calabresa Acebolada">
+                <h3>Calabresa Acebolada</h3>
+                <p>fatias de calabresa fritas com cebola, temperadas a gosto.</p>
+                <strong>R$ 28,90</strong>
+                <button class="btn" onclick="addToCart('Calabresa Acebolada', 28.90)">Adicionar</button>
+            </li>
+            </ul>
+             </section>
+
+             <section id="pizza" class="pizza">
+        <h2>Pizza</h2>
+        <ul class="menu-grid">
+
+             <li>
+                <img src="https://images.unsplash.com/photo-1598023696416-0193a0bcd302?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bWFyZ2hlcml0YSUyMHBpenphfGVufDB8fDB8fHww" alt="Margherita">
+                <h3>Margherita</h3>
+                <p>Massa de pizza, molho de tomate, mussarela, tomate fatiado, manjericão fresco, azeite de oliva</p>
+                <strong>R$ 35,00</strong>
+                <button class="btn" onclick="addToCart('Margherita', 35.00)">Adicionar</button>
+            </li>
+
+             <li>
+                <img src="https://images.unsplash.com/photo-1747654168933-a0a0c9d78d68?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8UG9ydHVndWVzYSUyMHBpenphfGVufDB8fDB8fHww" alt="Portuguesa">
+                <h3>Portuguesa</h3>
+                <p>Massa de pizza, molho de tomate, mussarela, presunto, ovos cozidos, cebola, pimentão, azeitonas, orégano.</p>
+                <strong>R$ 40,00</strong>
+                <button class="btn" onclick="addToCart('Portuguesa', 40.00)">Adicionar</button>
+            </li>
+
+             <li>
+                <img src="https://media.istockphoto.com/id/1364654176/pt/foto/catupiry-and-chicken-pizza-without-border-on-wooden-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=ZRk9aJSy2rkW9WqqWHhX8CLTCjCaDb0MDGfK6LDOvVk=" alt="Frango com Catupiry">
+                <h3>Frango com Catupiry</h3>
+                <p>Massa de pizza, molho de tomate, mussarela, frango desfiado, Catupiry, orégano.</p>
+                <strong>R$ 42,00</strong>
+                <button class="btn" onclick="addToCart('Frango com Catupiry', 42.00)">Adicionar</button>
+            </li>
+
+             <li>
+                <img src="https://images.unsplash.com/photo-1732223229355-95a1433404bf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fFF1YXRybyUyMFF1ZWlqb3MlMjBwaXp6YXxlbnwwfHwwfHx8MA%3D%3D" alt="Quatro Queijos">
+                <h3>Quatro Queijos</h3>
+                <p>Massa de pizza, molho de tomate, mussarela, parmesão, provolone, gorgonzola, orégano.</p>
+                <strong>R$ 45,00</strong>
+                <button class="btn" onclick="addToCart('Quatro Queijos', 45.00)">Adicionar</button>
+            </li>
+            </ul>
+             </section>
+
+             <section id="refri" class="refri">
+        <h2>Refrigerante</h2>
+        <ul class="menu-grid">
+
+             <li>
+                <img src="https://images.unsplash.com/photo-1716800586014-fea19e9453fb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Q29jYS1Db2xhJTIwMzUwbWx8ZW58MHx8MHx8fDA%3D" alt="Coca-Cola 350ml">
+                <h3>Coca-Cola 350ml</h3>
+                <p>refrigerante Coca-Cola gelado, 350ml.</p>
+                <strong>R$ 7,00</strong>
+                <button class="btn" onclick="addToCart('Coca-Cola 350ml', 7.00)">Adicionar</button>
+            </li>
+
+             <li>
+                <img src="https://images.unsplash.com/photo-1617814192855-5bd13c3f0977?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fENvY2EtQ29sYSUyMDJMaXRyb3N8ZW58MHx8MHx8fDA%3D" alt="Coca-Cola 2L">
+                <h3>Coca-Cola 2L</h3>
+                <p>refrigerante Coca-Cola gelado, 2 litros.</p>
+                <strong>R$ 15,00</strong>
+                <button class="btn" onclick="addToCart('Coca-Cola 2L', 15.00)">Adicionar</button>
+            </li>
+
+             <li>
+                <img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cmVmcmlnZXJhbnRlfGVufDB8fDB8fHww" alt="Guaraná 350ml">
+                <h3>Guaraná 350ml</h3>
+                <p>refrigerante Guaraná gelado, 350ml.</p>
+                <strong>R$ 6,50</strong>
+                <button class="btn" onclick="addToCart('Guaraná 350ml', 6.50)">Adicionar</button>
+            </li>
+
+             <li>
+                <img src="https://media.istockphoto.com/id/185220248/pt/foto/cola-garrafa-com-r%C3%B3tulo-em-branco-sobre-um-fundo-branco.jpg?s=612x612&w=0&k=20&c=wzje9mxQn0ziACgiG47ytqRrKpJNd8mujemh-YTj0Hc=" alt="Guaraná 2L">
+                <h3>Guaraná 2L</h3>
+                <p>refrigerante Guaraná gelado, 2 litros.</p>
+                <strong>R$ 14,00</strong>
+                <button class="btn" onclick="addToCart('Guaraná 2L', 14.00)">Adicionar</button>
+            </li>
+            </ul>
+             </section>
+
+
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre" class="sobre">
+        <h2>Sobre Nós</h2>
+        <div class="sobre-wrapper">
+            <img src="https://plus.unsplash.com/premium_photo-1661883237884-263e8de8869b?w=500&auto=format&fit=crop" alt="Nossa Cozinha">
+            <div>
+                <p>Desde 2020 oferecendo hambúrgueres artesanais com ingredientes selecionados.</p>
+                <ul>
+                    <li>🥩 Carne Fresca - 100% bovina selecionada</li>
+                    <li>🚀 Entrega Rápida - Máximo 40 minutos</li>
+                    <li>💳 Pagamento Fácil - PIX, cartão ou dinheiro</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="cta">
+        <h2>Bateu a Fome?</h2>
+        <a href="https://wa.me/5511999999999" class="btn btn-light">📲 Pedir pelo WhatsApp</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contato">
+        <p>© 2025 - Burger House</p>
+    </footer>
+
+    <!-- CARRINHO -->
+    <div class="cart">
+        <h3>🛒 Carrinho</h3>
+        <ul id="cart-items"></ul>
+        <p>Total: <strong>R$ <span id="total">0,00</span></strong></p>
+        <button class="btn" onclick="checkout()">Finalizar no WhatsApp</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
